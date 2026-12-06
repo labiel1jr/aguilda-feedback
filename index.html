@@ -203,7 +203,7 @@ const SECOES = [
     { id: "nome", tipo: "texto", texto: "Seu nome ou apelido", ajuda: "Opcional. Só para eu saber a quem agradecer." },
     { id: "plataforma", tipo: "escolha", texto: "Onde você jogou?", obrig: true, opcoes: ["Celular (Android)", "PC (Windows)", "Os dois"] },
     { id: "tempo", tipo: "escolha", texto: "Quanto tempo jogou, somando tudo?", opcoes: ["Menos de 30 min", "30 min a 1 h", "1 a 3 h", "Mais de 3 h"] },
-    { id: "capitulo", tipo: "escolha", texto: "Até onde você chegou?", obrig: true, opcoes: ["Capítulo 1", "Capítulo 2", "Capítulo 3", "Capítulo 4", "Terminei o jogo"] },
+    { id: "capitulo", tipo: "escolha", texto: "Até onde você chegou?", obrig: true, opcoes: ["Capítulo 1", "Capítulo 2", "Capítulo 3", "Capítulo 4", "Capítulo 5", "Capítulo 6", "Terminei o jogo"] },
     { id: "perfil", tipo: "escolha", texto: "Você costuma jogar jogos de estratégia ou RPG?", opcoes: ["Quase nunca", "Às vezes", "Sempre"] },
   ]},
   { titulo: "Entendendo o jogo", sub: "1 = não entendi nada · 5 = ficou muito claro", selo: "selo_pessoal", perguntas: [
@@ -256,8 +256,8 @@ const SECOES = [
       { id: "salao", tipo: "escala", texto: "O salão da guilda mudando com as melhorias construídas", extra: "Não reparei" },
       { id: "tela_final", tipo: "escala", texto: "A tela de final do Ato 1 (o convite, as cenas do que vem e os créditos)", extra: "Não cheguei ao fim do Ato 1" },
       { id: "lowen", tipo: "escala", texto: "Lowen, o elfo mago do Capítulo 2 (e os segredos dele nos bastidores)", extra: "Não cheguei ao Capítulo 2" },
-      { id: "idioma_jogado", tipo: "escolha", texto: "Em que idioma você jogou?", opcoes: ["Português", "English", "Español"] },
-      { id: "idioma_obs", tipo: "texto", texto: "Viu algum texto sem traduzir ou estranho? Onde?", ajuda: "Se jogou em inglês ou espanhol." },
+      { id: "idioma_jogado", tipo: "escolha", texto: "Em que idioma você jogou?", opcoes: ["Português", "English", "Español", "Français", "Deutsch", "简体中文", "日本語"] },
+      { id: "idioma_obs", tipo: "texto", texto: "Viu algum texto sem traduzir ou estranho? Onde?", ajuda: "Se jogou em outro idioma que não o português." },
       { id: "tutorial_ajudou", tipo: "escolha", texto: "As dicas do tutorial ajudaram a entender o jogo?", opcoes: ["Sim", "Um pouco", "Não", "Desliguei"] },
       { id: "tamanho_texto", tipo: "escolha", texto: "Dá para ler o texto com conforto?", ajuda: "No celular, a opção Texto fica na tela de título e no menu ☰.", opcoes: ["Sim, do jeito que veio", "Sim, depois de aumentar", "Ainda está pequeno", "Não achei a opção"] },
     ]},
@@ -501,11 +501,11 @@ document.getElementById("again").addEventListener("click", () => {
 });
 
 function traduzirPagina() {
-  document.documentElement.lang = { en: "en", es: "es", pt: "pt-BR" }[LANG];
+  document.documentElement.lang = { en: "en", es: "es", pt: "pt-BR", fr: "fr", de: "de", zh: "zh-CN", ja: "ja" }[LANG];
   document.querySelectorAll("[data-i18n]").forEach(n => { n.textContent = T(n.getAttribute("data-i18n")); });
   document.querySelectorAll("[data-i18n-html]").forEach(n => { n.innerHTML = T(n.getAttribute("data-i18n-html")); });   // texto fixo da página
   const nav = document.getElementById("langs");
-  for (const [code, nome] of [["pt", "Português"], ["en", "English"], ["es", "Español"]]) {
+  for (const [code, nome] of [["pt", "Português"], ["en", "English"], ["es", "Español"], ["fr", "Français"], ["de", "Deutsch"], ["zh", "简体中文"], ["ja", "日本語"]]) {
     const q = new URLSearchParams(location.search); q.set("lang", code);
     nav.append(el("a", { href: "?" + q.toString(), "aria-current": String(code === LANG) }, nome));
   }

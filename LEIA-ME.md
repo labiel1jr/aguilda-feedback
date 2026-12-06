@@ -4,6 +4,7 @@ Página estática (um `index.html`) com a arte do jogo, para quem testou contar 
 As respostas vão para uma **planilha Google** (uma linha por pessoa). O WhatsApp e o "Copiar respostas" ficam como reserva.
 
 - `index.html` — a página inteira (perguntas no começo do `<script>`, em `SECOES`).
+- `i18n.js` — as traduções da página em inglês, espanhol, francês, alemão, chinês simplificado e japonês (o português é a chave e o que vai para a planilha). O jogo abre a página com `?lang=` no idioma em que se está jogando.
 - `assets/` — artes do jogo otimizadas (≈ 450 KB). Gerar de novo: `python tools/copiar_artes.py <pasta do repositório AGuilda>`.
 - `apps-script/Codigo.gs` — o código que grava na planilha.
 
