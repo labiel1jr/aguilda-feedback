@@ -59,6 +59,7 @@ body::before { content: ""; position: fixed; inset: 0; background: rgba(28, 20, 
 .novas { margin: 0 0 18px; padding-left: 22px; color: var(--ink); }
 .novas li { margin: 0 0 6px; }
 .novas b { color: #5b3a17; }
+.faixa { display: block; width: calc(100% + 8px); height: auto; aspect-ratio: 12 / 5; object-fit: cover; margin: -4px -4px 14px; border-radius: 6px; border: 3px solid #3d2f22; box-shadow: 0 3px 8px rgba(0,0,0,.35); }
 .selo-sec { float: right; width: 44px; height: 44px; margin: -12px -6px 0 8px; opacity: .9; }
 
 .q { margin: 20px 0 0; border: 0; padding: 0; min-width: 0; }
@@ -173,6 +174,7 @@ footer { margin-top: 40px; text-align: center; font-size: 15px; color: var(--mut
 
   <main id="thanks" class="obrigado hidden" aria-live="polite">
     <img class="selo" src="assets/selo_lendario.png" alt="">
+    <img class="faixa" src="assets/faixas/veteranos.webp" alt="" width="720" height="300">
     <h2 data-i18n="A guilda agradece!">A guilda agradece!</h2>
     <p id="thanks-txt" data-i18n="Sua resposta foi selada e enviada.">Sua resposta foi selada e enviada.</p>
     <div class="btns"><button class="btn alt" type="button" id="again"><img src="assets/voltar.png" alt=""><span data-i18n="Responder de novo">Responder de novo</span></button></div>
@@ -194,38 +196,38 @@ const EMAIL = "";
 const HEROIS = [
   ["theo", "Theo", "Paladino"], ["lyssa", "Lyssa", "Ladina"], ["mira", "Mira", "Maga"], ["senna", "Senna", "Guerreira"],
   ["bram", "Bram", "Bardo"], ["vera", "Vera", "Guerreira"], ["corin", "Corin", "Clérigo"], ["halvard", "Halvard", "Guerreiro"],
-  ["midas", "Midas", "Artífice"], ["ferrolho", "Ferrolho", "Companheiro"], ["lowen", "Lowen", "Mago"],
+  ["midas", "Midas", "Artífice"], ["ferrolho", "Ferrolho", "Companheiro"], ["lowen", "Lowen", "Mago"], ["oropher", "Oropher", "Patrulheiro"],
 ];
 
 // Seções e perguntas. tipo: escolha | escala | nps | heroi | texto | longo
 const SECOES = [
-  { titulo: "Quem é você na guilda", sub: "Para entender de onde vem cada resposta.", selo: "selo_comum", perguntas: [
+  { titulo: "Quem é você na guilda", faixa: "vestibulo", sub: "Para entender de onde vem cada resposta.", selo: "selo_comum", perguntas: [
     { id: "nome", tipo: "texto", texto: "Seu nome ou apelido", ajuda: "Opcional. Só para eu saber a quem agradecer." },
     { id: "plataforma", tipo: "escolha", texto: "Onde você jogou?", obrig: true, opcoes: ["Celular (Android)", "PC (Windows)", "Os dois"] },
     { id: "tempo", tipo: "escolha", texto: "Quanto tempo jogou, somando tudo?", opcoes: ["Menos de 30 min", "30 min a 1 h", "1 a 3 h", "Mais de 3 h"] },
     { id: "capitulo", tipo: "escolha", texto: "Até onde você chegou?", obrig: true, opcoes: ["Capítulo 1", "Capítulo 2", "Capítulo 3", "Capítulo 4", "Capítulo 5", "Capítulo 6", "Terminei o jogo"] },
     { id: "perfil", tipo: "escolha", texto: "Você costuma jogar jogos de estratégia ou RPG?", opcoes: ["Quase nunca", "Às vezes", "Sempre"] },
   ]},
-  { titulo: "Entendendo o jogo", sub: "1 = não entendi nada · 5 = ficou muito claro", selo: "selo_pessoal", perguntas: [
+  { titulo: "Entendendo o jogo", faixa: "biblioteca", sub: "1 = não entendi nada · 5 = ficou muito claro", selo: "selo_pessoal", perguntas: [
     { id: "clareza_chance", tipo: "escala", texto: "O que aumenta a chance de sucesso de uma missão (quem mandar, vínculos, itens, magias)" },
     { id: "clareza_mapa", tipo: "escala", texto: "O Mapa Mágico e as escolhas de rota" },
     { id: "clareza_relacoes", tipo: "escala", texto: "As relações entre os heróis (afinidade, vínculos, bastidores)" },
     { id: "clareza_extras", tipo: "escala", texto: "Os contratos e o Grimório", ajuda: "Se não chegou a ver, pode pular." },
     { id: "confuso", tipo: "longo", texto: "O que ficou confuso ou você só descobriu tarde demais?" },
   ]},
-  { titulo: "Dificuldade", sub: "Se o jogo foi justo com você.", selo: "selo_urgente", perguntas: [
+  { titulo: "Dificuldade", faixa: "derrota", sub: "Se o jogo foi justo com você.", selo: "selo_urgente", perguntas: [
     { id: "dificuldade", tipo: "escolha", texto: "No geral, o jogo foi…", opcoes: ["Fácil demais", "Na medida", "Difícil demais", "Injusto (perdi sem entender por quê)"] },
     { id: "travou_onde", tipo: "texto", texto: "Teve um momento em que você empacou? Onde?", ajuda: "Uma missão, um capítulo, uma tela…" },
     { id: "ninho", tipo: "escolha", texto: "O ataque ao Ninho do Corvo (final do Capítulo 4)", opcoes: ["Não cheguei", "Justo", "Difícil demais", "Fácil demais"] },
   ]},
-  { titulo: "Heróis e história", sub: "Toque no retrato.", selo: "selo_pessoal", perguntas: [
+  { titulo: "Heróis e história", faixa: "acampamento", sub: "Toque no retrato.", selo: "selo_pessoal", perguntas: [
     { id: "favorito", tipo: "heroi", texto: "Seu herói favorito" },
     { id: "esquecido", tipo: "heroi", texto: "Quem você quase nunca mandava em missão?", nenhum: "Usei todo mundo" },
     { id: "por_que_esquecido", tipo: "texto", texto: "Por quê?", ajuda: "Fraco, sem graça, não combinava com os outros…" },
     { id: "relacoes_mudaram", tipo: "escolha", texto: "As relações e os bastidores mudaram suas escolhas de quem mandar?", opcoes: ["Não", "Um pouco", "Muito"] },
     { id: "historia", tipo: "escala", texto: "A história te prendeu?", ends: ["Nem um pouco", "Muito"] },
   ]},
-  { titulo: "O que mudou", sub: "Novidades das versões 0.9.3 até hoje. Se você jogou uma versão anterior, pode pular esta parte.", selo: "selo_lendario",
+  { titulo: "O que mudou", faixa: "sede_corte", sub: "Novidades das versões 0.9.3 até hoje. Se você jogou uma versão anterior, pode pular esta parte.", selo: "selo_lendario",
     lista: [
       "<b>Cartão da minha guilda</b>: no fim de cada capítulo e no epílogo, uma imagem com quem ficou, quem saiu, o laço mais forte e o maior atrito, pronta para salvar e mostrar.",
       "<b>Tela de final do Ato 1</b>: o convite para acompanhar o jogo, cenas do que vem por aí e os créditos com música (também no título e nas Opções).",
@@ -261,22 +263,22 @@ const SECOES = [
       { id: "tutorial_ajudou", tipo: "escolha", texto: "As dicas do tutorial ajudaram a entender o jogo?", opcoes: ["Sim", "Um pouco", "Não", "Desliguei"] },
       { id: "tamanho_texto", tipo: "escolha", texto: "Dá para ler o texto com conforto?", ajuda: "No celular, a opção Texto fica na tela de título e no menu ☰.", opcoes: ["Sim, do jeito que veio", "Sim, depois de aumentar", "Ainda está pequeno", "Não achei a opção"] },
     ]},
-  { titulo: "Melhorias que você quer", sub: "Ajude a decidir o que vem a seguir.", selo: "selo_pessoal", perguntas: [
+  { titulo: "Melhorias que você quer", faixa: "forja", sub: "Ajude a decidir o que vem a seguir.", selo: "selo_pessoal", perguntas: [
       { id: "prioridade", tipo: "escolha", texto: "O que deveria vir primeiro?", opcoes: ["Mais missões e arcos", "Mais heróis", "Mais cenas e bastidores", "Explicar melhor as regras", "Equilibrar a dificuldade", "Mais arte e música"] },
       { id: "tutorial", tipo: "escolha", texto: "Um tutorial guiado nas primeiras missões ajudaria?", opcoes: ["Sim", "Tanto faz", "Não"] },
       { id: "melhoria", tipo: "longo", texto: "Tem uma ideia de melhoria? Pode ser grande ou pequena.", ajuda: "Uma tela mais clara, um tipo de missão, um herói que você queria ver, um botão que faltou…" },
       { id: "heroi_desejado", tipo: "texto", texto: "Que tipo de herói você gostaria de ver na guilda?", ajuda: "Classe, raça, um defeito interessante…" },
   ]},
-  { titulo: "Arte e som", sub: "1 = não gostei · 5 = gostei muito", selo: "selo_comum", perguntas: [
+  { titulo: "Arte e som", faixa: "porta", sub: "1 = não gostei · 5 = gostei muito", selo: "selo_comum", perguntas: [
     { id: "arte", tipo: "escala", texto: "A arte (retratos, cenas, quadro de avisos, mapa)" },
     { id: "musica", tipo: "escala", texto: "A música", extra: "Joguei sem som" },
     { id: "arte_comentario", tipo: "texto", texto: "Alguma arte ou tela que ficou estranha?" },
   ]},
-  { titulo: "Problemas", sub: "Bugs, travamentos, coisas fora do lugar.", selo: "selo_urgente", perguntas: [
+  { titulo: "Problemas", faixa: "adega", sub: "Bugs, travamentos, coisas fora do lugar.", selo: "selo_urgente", perguntas: [
     { id: "bug", tipo: "escolha", texto: "Encontrou algum erro?", opcoes: ["Não", "Sim"] },
     { id: "bug_desc", tipo: "longo", texto: "O que aconteceu, em qual tela e o que você tinha feito antes?", se: ["bug", "Sim"] },
   ]},
-  { titulo: "O selo final", sub: "As perguntas que mais importam.", selo: "selo_lendario", perguntas: [
+  { titulo: "O selo final", faixa: "escritorio", sub: "As perguntas que mais importam.", selo: "selo_lendario", perguntas: [
     { id: "nps", tipo: "nps", texto: "De 0 a 10, quanto você recomendaria A Guilda a um amigo?", obrig: true },
     { id: "mudaria", tipo: "longo", texto: "Se você pudesse mudar uma coisa no jogo, o que seria?" },
     { id: "gostou", tipo: "longo", texto: "E o que você mais gostou?" },
@@ -371,6 +373,7 @@ function montar() {
   f.replaceChildren();
   for (const s of SECOES) {
     const sec = el("section", { class: "cartaz" });
+    if (s.faixa) sec.append(el("img", { class: "faixa", src: `assets/faixas/${s.faixa}.webp`, alt: "", loading: "lazy", width: "720", height: "300" }));   // cena do jogo no topo do cartaz
     sec.append(el("img", { class: "selo-sec", src: `assets/${s.selo}.png`, alt: "" }), el("h2", {}, T(s.titulo)), el("p", { class: "sub" }, T(s.sub)));
     if (s.lista) {
       const ul = el("ul", { class: "novas" });

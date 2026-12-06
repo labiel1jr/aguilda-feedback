@@ -5,7 +5,7 @@ As respostas vão para uma **planilha Google** (uma linha por pessoa). O WhatsAp
 
 - `index.html` — a página inteira (perguntas no começo do `<script>`, em `SECOES`).
 - `i18n.js` — as traduções da página em inglês, espanhol, francês, alemão, chinês simplificado e japonês (o português é a chave e o que vai para a planilha). O jogo abre a página com `?lang=` no idioma em que se está jogando.
-- `assets/` — artes do jogo otimizadas (≈ 450 KB). Gerar de novo: `python tools/copiar_artes.py <pasta do repositório AGuilda>`.
+- `assets/` — artes do jogo otimizadas (≈ 800 KB), incluindo `assets/faixas/`: uma cena do jogo no topo de cada seção (cômodos da sede e cenas de dupla da v0.9.43; nunca os desfechos do Capítulo 6, que contariam o fim). Gerar de novo: `python tools/copiar_artes.py <pasta do repositório AGuilda>`.
 - `apps-script/Codigo.gs` — o código que grava na planilha.
 
 ## 1. A planilha (uma vez)

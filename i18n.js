@@ -3,6 +3,7 @@
 // ficarem juntas nas mesmas colunas. Idioma: ?lang=en|es|fr|de|zh|ja|pt (o jogo manda), senão o do navegador.
 const I18N = {
   en: {
+    "Patrulheiro": "Ranger",
     "Que momento do jogo você contaria para um amigo?": "Which moment of the game would you tell a friend about?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "A choice, a twist, someone who left the guild, a funny disaster…",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "The My guild card (end of chapter and epilogue)",
@@ -106,6 +107,7 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "Couldn't copy automatically in this browser. Use WhatsApp.",
   },
   es: {
+    "Patrulheiro": "Guardabosques",
     "Que momento do jogo você contaria para um amigo?": "¿Qué momento del juego le contarías a un amigo?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Una elección, un giro, alguien que dejó el gremio, un desastre gracioso…",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "La tarjeta de mi gremio (fin de capítulo y epílogo)",
@@ -208,6 +210,7 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "No se pudo copiar automáticamente en este navegador. Usa WhatsApp.",
   },
   fr: {
+    "Patrulheiro": "Rôdeur",
     "Que momento do jogo você contaria para um amigo?": "Quel moment du jeu raconteriez-vous à un ami ?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Un choix, un rebondissement, quelqu’un qui a quitté la guilde, un désastre amusant…",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "La carte Ma guilde (fin de chapitre et épilogue)",
@@ -405,6 +408,7 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "Impossible de copier automatiquement dans ce navigateur. Utilisez WhatsApp.",
   },
   de: {
+    "Patrulheiro": "Waldläufer",
     "Que momento do jogo você contaria para um amigo?": "Von welchem Moment des Spiels würdest du einem Freund erzählen?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Eine Entscheidung, eine Wendung, jemand, der die Gilde verlassen hat, ein lustiges Desaster…",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "Die Karte Meine Gilde (Kapitelende und Epilog)",
@@ -602,6 +606,7 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "In diesem Browser konnte nicht automatisch kopiert werden. Nutze WhatsApp.",
   },
   zh: {
+    "Patrulheiro": "游侠",
     "Que momento do jogo você contaria para um amigo?": "游戏里的哪个时刻你会讲给朋友听？",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "一个选择、一次转折、某个离开公会的人、一场好笑的灾难……",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "“我的公会”卡片（章节结尾与尾声）",
@@ -799,6 +804,7 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "这个浏览器无法自动复制。请使用WhatsApp。",
   },
   ja: {
+    "Patrulheiro": "野伏",
     "Que momento do jogo você contaria para um amigo?": "ゲームのどの場面を友だちに話したいですか？",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "ひとつの選択、どんでん返し、ギルドを去った誰か、笑える大失敗……",
     "O Cartão da minha guilda (fim de capítulo e epílogo)": "「自分のギルドのカード」（章の終わりとエピローグ）",

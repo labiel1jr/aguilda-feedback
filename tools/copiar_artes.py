@@ -8,7 +8,17 @@ from pathlib import Path
 
 from PIL import Image
 
-HEROIS = ["theo", "lyssa", "mira", "senna", "bram", "vera", "corin", "halvard", "midas", "ferrolho"]
+HEROIS = ["theo", "lyssa", "mira", "senna", "bram", "vera", "corin", "halvard", "midas", "ferrolho", "lowen", "oropher"]
+
+# Faixa de cena no topo de cada seção (cômodos da sede e cenas de dupla, v0.9.43), cortada em 2,4:1.
+# Sem as cenas de desfecho do Capítulo 6: a página é pública e não deve contar o fim.
+FAIXAS = {
+    "vestibulo": "art/backgrounds/vestibulo.png", "biblioteca": "art/backgrounds/biblioteca.png",
+    "derrota": "art/scenes/par_bram_vera_derrota.png", "acampamento": "art/scenes/par_bram_corin_sinergia.png",
+    "sede_corte": "art/backgrounds/sede_corte.png", "forja": "art/backgrounds/forja.png",
+    "porta": "art/scenes/par_lyssa_theo_sinergia.png", "adega": "art/backgrounds/adega.png",
+    "escritorio": "art/backgrounds/escritorio_mestre.png", "veteranos": "art/scenes/par_theo_vera_sinergia.png",
+}
 
 # (origem no jogo, destino em assets/, largura máxima ou None para manter)
 GRANDES = [
@@ -37,6 +47,17 @@ def main() -> None:
         if largura and im.width > largura:
             im = im.resize((largura, round(im.height * largura / im.width)), Image.LANCZOS)
         im.save(out / dst, "WEBP", quality=82, method=6)
+    (out / "faixas").mkdir(exist_ok=True)
+    for nome, src in FAIXAS.items():
+        im = Image.open(jogo / src).convert("RGB")
+        alvo = 2.4
+        if im.width / im.height > alvo:
+            w = round(im.height * alvo)
+            im = im.crop(((im.width - w) // 2, 0, (im.width - w) // 2 + w, im.height))
+        else:
+            h = round(im.width / alvo)
+            im = im.crop((0, (im.height - h) // 2, im.width, (im.height - h) // 2 + h))
+        im.resize((720, 300), Image.LANCZOS).save(out / "faixas" / f"{nome}.webp", "WEBP", quality=80, method=6)
     for src in PEQUENAS:
         Image.open(jogo / src).save(out / Path(src).name, optimize=True)
     icone = Image.open(jogo / "art/icon/icone_mestre.png")
