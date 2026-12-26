@@ -1,0 +1,29 @@
+A GUILDA (THE GUILD): PRESS KIT
+
+Title: A Guilda (The Guild)
+Developer: BIT 42 Studio (Brazil)
+Status: In development, playable on itch.io
+Platforms: Web browser, Windows, Android
+Price: Free
+Genre: Narrative guild management RPG, dark medieval fantasy
+Languages: English, Brazilian Portuguese, Spanish, French, German, Simplified Chinese, Japanese
+Engine: Godot 4.7
+AI disclosure: Art, code, text and music made with the help of AI tools
+Play: labiel1.itch.io/a-guilda
+Trailer: vimeo.com/1258069784
+Contact: discord.gg/GQKbkyctp2 or comments on the itch.io page
+
+About
+
+The Grey Raven Guild is broke, its master is missing and the Council wants the doors shut in five days. You are the one left behind the desk. You never swing a sword: you read the notices, decide who goes, with whom and how, and stamp the order with a wax seal.
+Then you live with it. Send two rivals on the same road and they may let each other down when the wolves show up. Send them again after a night at the tavern and they may cover each other's backs. The same mission tells a different story depending on who you sent.
+
+Features
+
+- Eleven adventurers with rivalries, debts and secrets, and bonds that change with every mission.
+- A Magic Map for each expedition: choose the path and roll a d20 when things go wrong.
+- Turn-based row combat in which friends fight better side by side, and rivals fight worse.
+- Personal arcs in which the final decision belongs to the hero, not to you.
+- Failure is not the end: it opens other stories.
+- Six chapters available now: the whole of Act 1 and the start of Act 2.
+- For players of Darkest Dungeon, Dispatch and Slay the Spire.
