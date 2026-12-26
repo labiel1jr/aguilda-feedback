@@ -229,6 +229,7 @@ const SECOES = [
   ]},
   { titulo: "O que mudou", faixa: "sede_corte", sub: "Novidades das versões 0.9.3 até hoje. Se você jogou uma versão anterior, pode pular esta parte.", selo: "selo_lendario",
     lista: [
+      "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.",
       "<b>Cartão da minha guilda</b>: no fim de cada capítulo e no epílogo, uma imagem com quem ficou, quem saiu, o laço mais forte e o maior atrito, pronta para salvar e mostrar.",
       "<b>Tela de final do Ato 1</b>: o convite para acompanhar o jogo, cenas do que vem por aí e os créditos com música (também no título e nas Opções).",
       "<b>Arco do Halvard, A Lua de Vau-Salgado</b> (Capítulo 4): a noite em que a guilda vê a fera, e a manhã em que decide como ele vai viver com ela.",
@@ -246,6 +247,9 @@ const SECOES = [
       "<b>Tamanho do texto</b> nas Opções e na tela de título; o Grimório avisa (✦) quando dá para aprender magia nova.",
     ],
     perguntas: [
+      { id: "intencao_inimigo", tipo: "escala", texto: "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe", extra: "Não reparei" },
+      { id: "casa_lembra", tipo: "escala", texto: "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)", extra: "Não reparei" },
+      { id: "facanha_dia", tipo: "escala", texto: "A façanha do dia no quadro de avisos deu vontade de jogar diferente", extra: "Não reparei" },
       { id: "midas_ferrolho", tipo: "escala", texto: "Midas e o Ferrolho (mandar o Ferrolho sozinho, consertá-lo, as infusões da bancada)", extra: "Não cheguei a usar" },
       { id: "reacoes", tipo: "escala", texto: "O resultado das missões mudando conforme quem você mandou", extra: "Não reparei" },
       { id: "arco_favorito", tipo: "escolha", texto: "Qual arco pessoal você mais gostou?", opcoes: ["Vera (Os Túmulos da Colina)", "Bram (A Balada do Corvo Ladrão)", "Lyssa (A Casa das Agulhas)", "Corin (A Confissão de Edrel)", "Senna (A Horda de Ulag)", "Midas (A Mão do Sindicato)", "Theo (A Palavra Dada)", "Halvard (A Lua de Vau-Salgado)", "Não joguei nenhum"] },

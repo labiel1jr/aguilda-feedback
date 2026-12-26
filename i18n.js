@@ -3,6 +3,10 @@
 // ficarem juntas nas mesmas colunas. Idioma: ?lang=en|es|fr|de|zh|ja|pt (o jogo manda), senão o do navegador.
 const I18N = {
   en: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>Your choices come back</b> (0.9.53): enemies show who they will hit, the guild remembers what you decided days later, the feat of the day, Old Zita's market, fairer dice and new music.",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "In fights, seeing who each enemy will attack helped you pick a move",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "The guild remembering your choices days later (lines, scenes, messages)",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "The feat of the day on the notice board made you want to play differently",
     "Patrulheiro": "Ranger",
     "Que momento do jogo você contaria para um amigo?": "Which moment of the game would you tell a friend about?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "A choice, a twist, someone who left the guild, a funny disaster…",
@@ -107,6 +111,10 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "Couldn't copy automatically in this browser. Use WhatsApp.",
   },
   es: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>Tus decisiones vuelven</b> (0.9.53): los enemigos muestran a quién van a golpear, el gremio recuerda días después lo que decidiste, la hazaña del día, el mercado de Doña Zita, dados más justos y música nueva.",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "En el combate, ver a quién va a atacar cada enemigo te ayudó a elegir el golpe",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "Que el gremio recuerde tus decisiones días después (frases, escenas, mensajes)",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "La hazaña del día en el tablón te dio ganas de jugar de otra manera",
     "Patrulheiro": "Guardabosques",
     "Que momento do jogo você contaria para um amigo?": "¿Qué momento del juego le contarías a un amigo?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Una elección, un giro, alguien que dejó el gremio, un desastre gracioso…",
@@ -210,6 +218,10 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "No se pudo copiar automáticamente en este navegador. Usa WhatsApp.",
   },
   fr: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>Vos choix reviennent</b> (0.9.53) : les ennemis montrent qui ils vont frapper, la guilde se souvient de vos décisions des jours plus tard, l’exploit du jour, le marché de Mère Zita, des dés plus justes et de nouvelles musiques.",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "En combat, voir qui chaque ennemi va attaquer vous a aidé à choisir votre coup",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "La guilde qui se souvient de vos choix des jours plus tard (répliques, scènes, messages)",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "L’exploit du jour sur le tableau d’affichage vous a donné envie de jouer autrement",
     "Patrulheiro": "Rôdeur",
     "Que momento do jogo você contaria para um amigo?": "Quel moment du jeu raconteriez-vous à un ami ?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Un choix, un rebondissement, quelqu’un qui a quitté la guilde, un désastre amusant…",
@@ -408,6 +420,10 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "Impossible de copier automatiquement dans ce navigateur. Utilisez WhatsApp.",
   },
   de: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>Deine Entscheidungen kehren zurück</b> (0.9.53): Gegner zeigen, wen sie angreifen, die Gilde erinnert sich Tage später an deine Entscheidungen, die Heldentat des Tages, der Markt von Frau Zita, fairere Würfel und neue Musik.",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "Im Kampf half es bei der Wahl, zu sehen, wen jeder Gegner angreift",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "Die Gilde erinnert sich Tage später an deine Entscheidungen (Sätze, Szenen, Nachrichten)",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "Die Heldentat des Tages am Anschlagbrett machte Lust, anders zu spielen",
     "Patrulheiro": "Waldläufer",
     "Que momento do jogo você contaria para um amigo?": "Von welchem Moment des Spiels würdest du einem Freund erzählen?",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "Eine Entscheidung, eine Wendung, jemand, der die Gilde verlassen hat, ein lustiges Desaster…",
@@ -606,6 +622,10 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "In diesem Browser konnte nicht automatisch kopiert werden. Nutze WhatsApp.",
   },
   zh: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>你的选择会回来</b>（0.9.53）：敌人会显示将要攻击谁，公会在几天后仍记得你的决定，还有今日壮举、齐塔大妈的集市、更公平的骰子和新音乐。",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "战斗中看到每个敌人将要攻击谁，有助于你选择招式",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "公会在几天后仍记得你的选择（台词、幕后场景、留言）",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "布告栏上的今日壮举让你想换一种玩法",
     "Patrulheiro": "游侠",
     "Que momento do jogo você contaria para um amigo?": "游戏里的哪个时刻你会讲给朋友听？",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "一个选择、一次转折、某个离开公会的人、一场好笑的灾难……",
@@ -804,6 +824,10 @@ const I18N = {
     "Não deu para copiar automaticamente neste navegador. Use o WhatsApp.": "这个浏览器无法自动复制。请使用WhatsApp。",
   },
   ja: {
+    "<b>Suas escolhas voltam</b> (0.9.53): os inimigos mostram quem vão atacar, a guilda lembra o que você decidiu dias depois, a façanha do dia, o mercado da Dona Zita, dados mais justos e músicas novas.": "<b>あなたの選択が返ってくる</b>（0.9.53）：敵が誰を狙うか見えるようになり、ギルドは数日後も決断を覚えています。本日の武勇、ジータばあさんの市場、より公平なダイス、新しい音楽も加わりました。",
+    "Na luta, ver quem cada inimigo vai atacar ajudou a escolher o golpe": "戦闘で敵が誰を狙うか見えることは、技を選ぶ助けになった",
+    "A guilda lembrar das suas escolhas dias depois (falas, bastidores, recados)": "数日後もギルドがあなたの選択を覚えていること（セリフ、舞台裏の場面、伝言）",
+    "A façanha do dia no quadro de avisos deu vontade de jogar diferente": "掲示板の「本日の武勇」で、いつもと違う遊び方をしたくなった",
     "Patrulheiro": "野伏",
     "Que momento do jogo você contaria para um amigo?": "ゲームのどの場面を友だちに話したいですか？",
     "Uma escolha, uma reviravolta, alguém que saiu da guilda, um desastre engraçado…": "ひとつの選択、どんでん返し、ギルドを去った誰か、笑える大失敗……",
